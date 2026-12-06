@@ -1,5 +1,5 @@
 window.HUAONE_META = {
- "updated": "2026-11-29",
+ "updated": "2026-12-06",
  "total": 118,
  "complete": 114,
  "categories": [
@@ -17,9 +17,9 @@ window.HUAONE_META = {
   "其他"
  ],
  "driveUrl": "https://drive.google.com/drive/folders/1iytHoLg1dH42tUC3GkN1b7mHhG6lgJXE",
- "lightSource": "https://bninwb.autolab.cloud/202610/me.html",
- "lightPeriod": "2026-05-01 - 2026-10-31 (6個月)",
- "lightMatched": 98
+ "lightSource": "https://bninwb.autolab.cloud/202611/me.html",
+ "lightPeriod": "2026-06-01 - 2026-11-30 (6個月)",
+ "lightMatched": 96
 };
 window.HUAONE_MEMBERS = [
  {
@@ -74,7 +74,7 @@ window.HUAONE_MEMBERS = [
   ],
   "slideUrl": "https://docs.google.com/presentation/d/1J4UYqHwO6Ektdlxreq_hiCepeKE5hyxGKKlBwEs1F9A/edit",
   "complete": true,
-  "light": "yellow"
+  "light": "red"
  },
  {
   "no": "003",
@@ -159,7 +159,7 @@ window.HUAONE_MEMBERS = [
   ],
   "slideUrl": "https://docs.google.com/presentation/d/1YsvYl6zJc7rV2A8kQm5YuQSK_PWsgro-0GGzijvFvMw/edit",
   "complete": false,
-  "light": "red"
+  "light": "yellow"
  },
  {
   "no": "008",
@@ -270,7 +270,7 @@ window.HUAONE_MEMBERS = [
   ],
   "slideUrl": "https://docs.google.com/presentation/d/1s8SyYn04cbpgwl2lR-9FDLoOek4FFia71VnQlFysb2Y/edit",
   "complete": true,
-  "light": "red"
+  "light": "black"
  },
  {
   "no": "044",
@@ -415,7 +415,7 @@ window.HUAONE_MEMBERS = [
   ],
   "slideUrl": "https://docs.google.com/presentation/d/1BKC-L2hRQreGozyggNNw77x6S5mSiHRLzZq1CNpiPD8/edit",
   "complete": true,
-  "light": "green"
+  "light": "yellow"
  },
  {
   "no": "071",
@@ -443,7 +443,7 @@ window.HUAONE_MEMBERS = [
   ],
   "slideUrl": "https://docs.google.com/presentation/d/1BKC-L2hRQreGozyggNNw77x6S5mSiHRLzZq1CNpiPD8/edit",
   "complete": true,
-  "light": "green"
+  "light": "yellow"
  },
  {
   "no": "074",
@@ -947,7 +947,7 @@ window.HUAONE_MEMBERS = [
   ],
   "slideUrl": "https://docs.google.com/presentation/d/1Ci161omddUCecFMZkWBCpmLTUHqsFMliDGAN1uT026E/edit",
   "complete": true,
-  "light": "red"
+  "light": "black"
  },
  {
   "no": "166",
@@ -974,7 +974,7 @@ window.HUAONE_MEMBERS = [
   ],
   "slideUrl": "https://docs.google.com/presentation/d/1YfVbdCzs6zoIPG4irxdrKBu-UUzOVORhzsVJTHcyvRs/edit",
   "complete": true,
-  "light": "red"
+  "light": "black"
  },
  {
   "no": "168",
@@ -1025,7 +1025,7 @@ window.HUAONE_MEMBERS = [
   ],
   "slideUrl": "https://docs.google.com/presentation/d/1YD4Le-wi-mjKhZA53sU9SY-GO7xcEKYFQpizZxrrM8g/edit",
   "complete": true,
-  "light": "black"
+  "light": null
  },
  {
   "no": "174",
@@ -1053,7 +1053,7 @@ window.HUAONE_MEMBERS = [
   ],
   "slideUrl": "https://docs.google.com/presentation/d/1Vvc58AWeXVIEK4AVNBjC-g7wyNbjDyYjZnMSOJv6o2M/edit",
   "complete": true,
-  "light": "black"
+  "light": null
  },
  {
   "no": "175",
@@ -1168,7 +1168,7 @@ window.HUAONE_MEMBERS = [
   ],
   "slideUrl": "https://docs.google.com/presentation/d/1Ip-FJmysNnQ8I8eyBU0zNblZfTKpo_1SZHP8kJwKqQU/edit",
   "complete": true,
-  "light": "black"
+  "light": "red"
  },
  {
   "no": "190",
@@ -1251,7 +1251,7 @@ window.HUAONE_MEMBERS = [
   ],
   "slideUrl": "https://docs.google.com/presentation/d/1PjWwkGS84XsUKsTT5Vdh9muuLHK7EiVkIoLbE-bB8zk/edit",
   "complete": true,
-  "light": "yellow"
+  "light": "green"
  },
  {
   "no": "196",
@@ -1561,7 +1561,7 @@ window.HUAONE_MEMBERS = [
   ],
   "slideUrl": "https://docs.google.com/presentation/d/1JG37owsGp0mb8MicckNi0svitbZnR1-pXj38j-M3ZnM/edit",
   "complete": true,
-  "light": "yellow"
+  "light": "green"
  },
  {
   "no": "225",
@@ -1703,7 +1703,7 @@ window.HUAONE_MEMBERS = [
   ],
   "slideUrl": "https://docs.google.com/presentation/d/18aWPOej9Gj9eLGU0YK8Pf1gvt3ICAYNA30CaShyGpws/edit",
   "complete": true,
-  "light": "green"
+  "light": "yellow"
  },
  {
   "no": "266",
@@ -1819,7 +1819,7 @@ window.HUAONE_MEMBERS = [
   ],
   "slideUrl": "https://docs.google.com/presentation/d/1hhNI2KoGIHTNab0VfWGdXUo6fc5NltNFFQv5i8sB8e4/edit",
   "complete": true,
-  "light": "red"
+  "light": "black"
  },
  {
   "no": "285",
@@ -1881,7 +1881,7 @@ window.HUAONE_MEMBERS = [
   ],
   "slideUrl": "https://docs.google.com/presentation/d/17p1g8iljKk0tw3huSiNVmhgZLOqlSTxGqQtHghDlAi8/edit",
   "complete": true,
-  "light": "red"
+  "light": "yellow"
  },
  {
   "no": "291",
@@ -2052,7 +2052,7 @@ window.HUAONE_MEMBERS = [
   ],
   "slideUrl": "https://docs.google.com/presentation/d/1CzB8S8vtab3EBcXOWyC0GQ5q73C2X02I3e22WpZUC7o/edit",
   "complete": true,
-  "light": "green"
+  "light": "yellow"
  },
  {
   "no": "318",
@@ -2240,7 +2240,7 @@ window.HUAONE_MEMBERS = [
   ],
   "slideUrl": "https://docs.google.com/presentation/d/1ikmMcdiQqshWux86akz_eKzEfxMJObz1cxduqdrgEVg/edit",
   "complete": true,
-  "light": "red"
+  "light": "black"
  },
  {
   "no": "351",
@@ -2401,7 +2401,7 @@ window.HUAONE_MEMBERS = [
   ],
   "slideUrl": "https://docs.google.com/presentation/d/1UTqSQGjMJ70pWktbJ7_MBzvCDWV63m7ymjvCrJ7lMyQ/edit",
   "complete": true,
-  "light": "yellow"
+  "light": "green"
  },
  {
   "no": "359",
@@ -2702,7 +2702,7 @@ window.HUAONE_MEMBERS = [
   ],
   "slideUrl": "https://docs.google.com/presentation/d/1ddNApwl9XPSNKs1x8tCoyzeoG5pLzjZDWxkv-aNcsnI/edit",
   "complete": true,
-  "light": "black"
+  "light": "red"
  },
  {
   "no": "378",
@@ -2839,7 +2839,7 @@ window.HUAONE_MEMBERS = [
   ],
   "slideUrl": "https://docs.google.com/presentation/d/1KCLGs3kyhZnYPpCvrAVRbOhWIYuzD3FzwO_B-NN2IJc/edit",
   "complete": true,
-  "light": "yellow"
+  "light": "green"
  },
  {
   "no": "383",
@@ -2950,7 +2950,7 @@ window.HUAONE_MEMBERS = [
   ],
   "slideUrl": "https://docs.google.com/presentation/d/1vaGEyDQcObMI4tJfjZ0nWd0Em5UjJkxLP03LOBgPRLc/edit",
   "complete": true,
-  "light": "green"
+  "light": "yellow"
  },
  {
   "no": "388",
@@ -3004,7 +3004,7 @@ window.HUAONE_MEMBERS = [
   ],
   "slideUrl": "https://docs.google.com/presentation/d/1mpJLY-TGeelBdjR-ihymkOyneRRQp8xfb1P9PuX4TjE/edit",
   "complete": true,
-  "light": "yellow"
+  "light": "red"
  },
  {
   "no": "390",
@@ -3058,7 +3058,7 @@ window.HUAONE_MEMBERS = [
   ],
   "slideUrl": "https://docs.google.com/presentation/d/1salmDQHafbi9WFcPVxHoHFBtj3jiLsJPN1MC-xqAyb4/edit",
   "complete": true,
-  "light": "red"
+  "light": "black"
  },
  {
   "no": "392",
@@ -3146,7 +3146,7 @@ window.HUAONE_MEMBERS = [
   ],
   "slideUrl": "https://docs.google.com/presentation/d/1-MlATK_nZQrvclDFLW9MfphNcC5MMYkDUgyeCYjzJZ0/edit",
   "complete": true,
-  "light": "green"
+  "light": "yellow"
  },
  {
   "no": "395",
@@ -3197,7 +3197,7 @@ window.HUAONE_MEMBERS = [
   ],
   "slideUrl": "https://docs.google.com/presentation/d/1eEDXibyk7lKqA6PB9gwirkOkVQHjD1t-juAWx8xapmc/edit",
   "complete": true,
-  "light": "yellow"
+  "light": "red"
  },
  {
   "no": "397",
